@@ -38,7 +38,14 @@ npm start
 
 ## 关于教学视频
 
-仓库不包含 `识字视频/`（21 个 MP4，约 1.3 GB）与 `拼音视频/`（13 个 MP4，约 0.4 GB），这两个目录已写入 `.gitignore`。视频版权归原作者所有，请自行准备并放入对应目录；文件名与每集起止时间见 `data/course.json` 中的 `video` 字段（以及 [docs/SPEC.md](docs/SPEC.md) 的说明）。没有视频时，「学」页的视频区域会显示占位提示，「写」「读」与拼音读音等功能不受影响。
+仓库不包含 `识字视频/`（21 个 MP4，约 1.3 GB）与 `拼音视频/`（13 个 MP4，约 0.4 GB），这两个目录已写入 `.gitignore`。可通过以下百度网盘链接下载：下载后保持目录名为 `拼音视频/`、`识字视频/`，放到项目根目录或平板 `识字乐园/` 根目录下（不要改动目录名和文件名）。
+
+| 文件夹 | 百度网盘链接 | 提取码 |
+| --- | --- | --- |
+| `拼音视频/`（13 个 MP4，约 0.4 GB） | [https://pan.baidu.com/s/13uJaYHZiyT01UcqXky7bNw?pwd=7tp2](https://pan.baidu.com/s/13uJaYHZiyT01UcqXky7bNw?pwd=7tp2) | `7tp2` |
+| `识字视频/`（21 个 MP4，约 1.3 GB） | [https://pan.baidu.com/s/18BR4IWYX0YU6e11ru4SPpg?pwd=jqx4](https://pan.baidu.com/s/18BR4IWYX0YU6e11ru4SPpg?pwd=jqx4) | `jqx4` |
+
+网盘链接可能失效，如有需要请及时转存备份。视频版权归原作者所有，仅供个人学习使用；文件名与每集起止时间见 `data/course.json` 中的 `video` 字段（以及 [docs/SPEC.md](docs/SPEC.md) 的说明）。没有视频时，「学」页的视频区域会显示占位提示，「写」「读」与拼音读音等功能不受影响。
 
 ## 目录结构
 
