@@ -1,0 +1,16 @@
+node_modules/
+.playwright-mcp/
+*.log
+data/course.backup.json
+
+# 本地工具配置
+.zhanlu/
+
+# 大体积教学视频（约 1.7 GB，GitHub 不收录，请自行准备并放入对应目录）
+识字视频/
+拼音视频/
+
+# 本地打包产物
+*.zip
+平板版/
+识字乐园-平板版/

@@ -1,0 +1,90 @@
+# 识字乐园 · 中华 3000 字
+
+面向平板的儿童识字应用，纯静态前端，包含「学 · 写 · 读」三个模块。无需后端、无需联网：可以通过本地服务器或局域网访问，也可以把整个文件夹拷到安卓平板上，用浏览器直接离线打开。
+
+内置拼音 13 集 + 汉字 180 集课程数据、1563 个汉字笔顺数据、45 段拼音字母读音音频、小学必背课文 10 册 91 篇注音课文与古诗文译文。
+
+| 学 | 写 | 读 |
+|:---:|:---:|:---:|
+| ![学](docs/screenshots/learn.jpg) | ![写](docs/screenshots/write.jpg) | ![读](docs/screenshots/read.jpg) |
+
+## 功能
+
+- **学**：左侧目录按拼音、汉字两个可折叠模块分组，自动定位到上次学习的课程；每集视频按起止时间切片播放，播完后自动进入本集书写。
+- **写**：汉字写页为左右双田字格（左格演示笔顺，右格灰色底字描写），可在「看字描红」与「闭眼默写」间切换，默写写错笔画会立即清除并对比；拼音写页为上下双四线三格；支持触控笔压力笔迹；点击示例汉字或拼音字母可听读音，显示本机学习进度。
+- **读**：10 册 91 篇注音课文，点击单个汉字朗读该字、点击标点或空白朗读整行/整段、点击古诗文译文条目朗读整句，朗读时逐字黄色高亮；长按课文中的汉字可跳到写页练习该字；支持隐藏拼音与全屏阅读。
+- **离线**：课程、课文、笔顺、拼音读音都保存在本地；直接以 `file://` 打开 `index.html` 也能完整使用。读页整句朗读使用设备自带的中文语音包，拼音字母与写页读音使用本地 MP3。
+
+## 快速开始
+
+需要 Node.js 18+。
+
+```powershell
+npm install
+npm start
+```
+
+浏览器打开 `http://localhost:5173`；平板与电脑在同一 Wi-Fi 时，打开终端输出的 `http://<电脑IP>:5173`。
+
+**不启动服务器、离线直接打开**：先运行 `npm run build:offline` 生成 `data/offline-data.js`，然后用浏览器直接打开 `index.html`。
+
+## 离线平板版
+
+1. 运行 `npm run build:offline`。
+2. 准备视频（本仓库不包含，见下文），将 `index.html`、`css/`、`js/`、`vendor/`、`data/`、`icons/`、`audio/`、`manifest.webmanifest`、`拼音视频/`、`识字视频/` 复制到平板的 `内部存储/识字乐园/`（可先打包成 zip 拷到平板后解压）。
+3. 在安卓平板上用 Chrome / Edge 等浏览器打开 `file:///sdcard/识字乐园/index.html`（部分设备为 `file:///storage/emulated/0/识字乐园/index.html`），并添加到主屏幕或桌面。
+
+适用范围：任意安卓平板；应用不绑定特定品牌。学习进度保存在所用浏览器的本地存储中。
+
+## 关于教学视频
+
+仓库不包含 `识字视频/`（21 个 MP4，约 1.3 GB）与 `拼音视频/`（13 个 MP4，约 0.4 GB），这两个目录已写入 `.gitignore`。视频版权归原作者所有，请自行准备并放入对应目录；文件名与每集起止时间见 `data/course.json` 中的 `video` 字段（以及 [docs/SPEC.md](docs/SPEC.md) 的说明）。没有视频时，「学」页的视频区域会显示占位提示，「写」「读」与拼音读音等功能不受影响。
+
+## 目录结构
+
+```text
+index.html                    单页应用入口
+css/styles.css                界面样式（平板横屏优先，适配竖屏与手机）
+js/store.js                   分组课程、视频片段、进度与本地存储
+js/dual-board.js              汉字写页双田字格组件
+js/pinyin-board.js            拼音写页四线三格组件
+js/read.js                    读模块：目录、注音课文、译文、点字/整段/译文朗读
+js/app.js                     学/写/读切换、视频播放器、发音映射与交互逻辑
+data/course.json              分组课程数据（拼音 13 课 + 汉字 180 集）
+data/hanzi/*.json             1563 个汉字笔顺数据
+data/reading/*.json           10 册 91 篇注音课文与古诗文译文
+data/offline-data.js          离线数据包（npm run build:offline 生成）
+audio/pinyin/                 45 段拼音字母读音音频（MP3）
+vendor/                       hanzi-writer、拼音字体及其许可文件
+scripts/                      数据同步与离线数据生成脚本
+server.js                     零依赖本地静态服务器（支持 Range）
+sw.js                         PWA 离线缓存
+manifest.webmanifest          PWA 清单
+docs/SPEC.md                  完整功能规格与实现说明
+docs/screenshots/             README 界面截图
+```
+
+## 脚本
+
+| 命令 | 作用 |
+| --- | --- |
+| `npm start` | 启动本地静态服务器（`http://localhost:5173`） |
+| `npm run build:offline` | 生成 `data/offline-data.js`，供 `file://` 离线打开 |
+| `npm run sync:hanzi` | 按课程与课文正文同步汉字笔顺数据 |
+| `npm run sync:pinyin` | 扫描 `拼音视频/` 并更新拼音课程目录与视频关联 |
+| `npm run sync:reading` | 从古文之家同步「小学必背课文」目录与注音数据 |
+
+修改 `data/` 下的课程、课文或笔顺数据（或运行同步脚本）后，请重新执行 `npm run build:offline`，让离线数据文件保持最新。
+
+## 数据来源与许可
+
+- 课文、注音与译文来自 [古文之家「小学必背课文」](https://www.cngwzj.com/jiaocai/#hjidx-cls-3260)，版权归原作者及网站所有，仅供个人学习使用；公开使用或分发前请确认内容授权。
+- 教学视频（未包含在本仓库中）版权归原作者所有，请勿将未经授权的内容用于分发。
+- 汉字笔顺数据来自 [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data)，遵循 Arphic Public License（见 `vendor/licenses/ARPHICPL.txt`）。
+- [hanzi-writer](https://github.com/chanind/hanzi-writer) 遵循 MIT 许可（见 `vendor/licenses/hanzi-writer-MIT.txt`）。
+- 拼音字体「宝宝字帖拼音常规体」遵循 SIL Open Font License 1.1（见 `vendor/fonts/OFL-PinyinFont.txt`）。
+- `audio/pinyin/` 下的拼音读音音频为本项目制作的本地 MP3 素材。
+
+## 详细文档
+
+完整功能规格、数据结构、视频片段说明、同步脚本与已知限制见 [docs/SPEC.md](docs/SPEC.md)。

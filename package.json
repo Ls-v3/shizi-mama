@@ -1,0 +1,23 @@
+{
+  "name": "zishu-lite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "识字乐园：面向平板的学、写、读识字与课文阅读应用",
+  "scripts": {
+    "start": "node server.js",
+    "sync:hanzi": "node scripts/sync-hanzi-data.js",
+    "sync:pinyin": "node scripts/sync-pinyin-videos.js",
+    "sync:reading": "node scripts/sync-reading-data.js",
+    "build:offline": "node scripts/build-offline-data.js"
+  },
+  "keywords": [
+    "识字",
+    "汉字",
+    "hanzi-writer",
+    "pwa"
+  ],
+  "dependencies": {
+    "hanzi-writer": "^3.7.3",
+    "hanzi-writer-data": "^2.0.1"
+  }
+}

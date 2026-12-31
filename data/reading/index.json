@@ -1,0 +1,662 @@
+{
+  "source": "https://www.cngwzj.com/jiaocai/#hjidx-cls-3260",
+  "updatedAt": "2026-12-29",
+  "grades": [
+    {
+      "id": "g1a",
+      "grade": "一年级",
+      "term": "上册",
+      "shortTitle": "一年级上册",
+      "title": "一年级上册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3275/",
+      "articleCount": 11,
+      "articles": [
+        {
+          "id": "88413",
+          "no": "1",
+          "title": "金木水火土",
+          "source": "/kewen/kewen/88413/"
+        },
+        {
+          "id": "88414",
+          "no": "2",
+          "title": "对韵歌",
+          "source": "/kewen/kewen/88414/"
+        },
+        {
+          "id": "83634",
+          "no": "3",
+          "title": "秋天",
+          "source": "/kewen/kewen/83634/"
+        },
+        {
+          "id": "83635",
+          "no": "4",
+          "title": "小小的船",
+          "source": "/kewen/kewen/83635/"
+        },
+        {
+          "id": "66510",
+          "no": "5",
+          "title": "江南",
+          "source": "/gushi/lianghan/66510/"
+        },
+        {
+          "id": "83636",
+          "no": "6",
+          "title": "四季",
+          "source": "/kewen/kewen/83636/"
+        },
+        {
+          "id": "66672",
+          "no": "7",
+          "title": "画",
+          "source": "/gushi/tangdai/66672/"
+        },
+        {
+          "id": "88428",
+          "no": "8",
+          "title": "大小多少",
+          "source": "/kewen/kewen/88428/"
+        },
+        {
+          "id": "88430",
+          "no": "9",
+          "title": "升国旗",
+          "source": "/kewen/kewen/88430/"
+        },
+        {
+          "id": "83648",
+          "no": "10",
+          "title": "比尾巴",
+          "source": "/kewen/kewen/83648/"
+        },
+        {
+          "id": "83720",
+          "no": "11",
+          "title": "雪地里的小画家",
+          "source": "/kewen/kewen/83720/"
+        }
+      ]
+    },
+    {
+      "id": "g1b",
+      "grade": "一年级",
+      "term": "下册",
+      "shortTitle": "一年级下册",
+      "title": "一年级下册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3276/",
+      "articleCount": 8,
+      "articles": [
+        {
+          "id": "83723",
+          "no": "1",
+          "title": "春夏秋冬",
+          "source": "/kewen/kewen/83723/"
+        },
+        {
+          "id": "83724",
+          "no": "2",
+          "title": "姓氏歌",
+          "source": "/kewen/kewen/83724/"
+        },
+        {
+          "id": "12928",
+          "no": "3",
+          "title": "静夜思",
+          "source": "/gushi/tangdai/12928/"
+        },
+        {
+          "id": "88395",
+          "no": "4",
+          "title": "古对今",
+          "source": "/kewen/kewen/88395/"
+        },
+        {
+          "id": "88397",
+          "no": "5",
+          "title": "人之初",
+          "source": "/kewen/kewen/88397/"
+        },
+        {
+          "id": "68791",
+          "no": "6",
+          "title": "池上",
+          "source": "/gushi/tangdai/68791/"
+        },
+        {
+          "id": "66595",
+          "no": "7",
+          "title": "小池",
+          "source": "/gushi/songdai/66595/"
+        },
+        {
+          "id": "88399",
+          "no": "8",
+          "title": "荷叶圆圆",
+          "source": "/kewen/kewen/88399/"
+        }
+      ]
+    },
+    {
+      "id": "g2a",
+      "grade": "二年级",
+      "term": "上册",
+      "shortTitle": "二年级上册",
+      "title": "二年级上册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3277/",
+      "articleCount": 8,
+      "articles": [
+        {
+          "id": "87318",
+          "no": "1",
+          "title": "植物妈妈有办法",
+          "source": "/kewen/kewen/87318/"
+        },
+        {
+          "id": "87320",
+          "no": "2",
+          "title": "树之歌",
+          "source": "/kewen/kewen/87320/"
+        },
+        {
+          "id": "87322",
+          "no": "3",
+          "title": "田家四季歌",
+          "source": "/kewen/kewen/87322/"
+        },
+        {
+          "id": "17443",
+          "no": "4",
+          "title": "登鹳雀楼",
+          "source": "/gushi/tangdai/17443/"
+        },
+        {
+          "id": "66814",
+          "no": "5",
+          "title": "望庐山瀑布",
+          "source": "/gushi/tangdai/66814/"
+        },
+        {
+          "id": "87328",
+          "no": "6",
+          "title": "日月潭",
+          "source": "/kewen/kewen/87328/"
+        },
+        {
+          "id": "66836",
+          "no": "7",
+          "title": "夜宿山寺",
+          "source": "/gushi/tangdai/66836/"
+        },
+        {
+          "id": "48657",
+          "no": "8",
+          "title": "敕勒歌",
+          "source": "/gushi/nanbeichao/48657/"
+        }
+      ]
+    },
+    {
+      "id": "g2b",
+      "grade": "二年级",
+      "term": "下册",
+      "shortTitle": "二年级下册",
+      "title": "二年级下册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3278/",
+      "articleCount": 6,
+      "articles": [
+        {
+          "id": "66671",
+          "no": "1",
+          "title": "村居",
+          "source": "/gushi/qingdai/66671/"
+        },
+        {
+          "id": "10613",
+          "no": "2",
+          "title": "咏柳",
+          "source": "/gushi/tangdai/10613/"
+        },
+        {
+          "id": "83676",
+          "no": "3",
+          "title": "传统节日",
+          "source": "/kewen/kewen/83676/"
+        },
+        {
+          "id": "66596",
+          "no": "4",
+          "title": "晓出净慈寺送林子方",
+          "source": "/gushi/songdai/66596/"
+        },
+        {
+          "id": "69798",
+          "no": "5",
+          "title": "绝句",
+          "source": "/gushi/tangdai/69798/"
+        },
+        {
+          "id": "87427",
+          "no": "6",
+          "title": "雷雨",
+          "source": "/kewen/kewen/87427/"
+        }
+      ]
+    },
+    {
+      "id": "g3a",
+      "grade": "三年级",
+      "term": "上册",
+      "shortTitle": "三年级上册",
+      "title": "三年级上册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3279/",
+      "articleCount": 9,
+      "articles": [
+        {
+          "id": "30712",
+          "no": "1",
+          "title": "山行",
+          "source": "/gushi/tangdai/30712/"
+        },
+        {
+          "id": "66564",
+          "no": "2",
+          "title": "赠刘景文",
+          "source": "/gushi/songdai/66564/"
+        },
+        {
+          "id": "66815",
+          "no": "3",
+          "title": "夜书所见",
+          "source": "/gushi/songdai/66815/"
+        },
+        {
+          "id": "87386",
+          "no": "4",
+          "title": "秋天的雨",
+          "source": "/kewen/kewen/87386/"
+        },
+        {
+          "id": "13374",
+          "no": "5",
+          "title": "望天门山",
+          "source": "/gushi/tangdai/13374/"
+        },
+        {
+          "id": "66563",
+          "no": "6",
+          "title": "饮湖上初晴后雨二首·其二",
+          "source": "/gushi/songdai/66563/"
+        },
+        {
+          "id": "22876",
+          "no": "7",
+          "title": "望洞庭",
+          "source": "/gushi/tangdai/22876/"
+        },
+        {
+          "id": "87365",
+          "no": "8",
+          "title": "大自然的声音",
+          "source": "/kewen/kewen/87365/"
+        },
+        {
+          "id": "86390",
+          "no": "9",
+          "title": "司马光",
+          "source": "/wenyanwen/yuandai/86390/"
+        }
+      ]
+    },
+    {
+      "id": "g3b",
+      "grade": "三年级",
+      "term": "下册",
+      "shortTitle": "三年级下册",
+      "title": "三年级下册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3280/",
+      "articleCount": 11,
+      "articles": [
+        {
+          "id": "74743",
+          "no": "1",
+          "title": "绝句",
+          "source": "/gushi/tangdai/74743/"
+        },
+        {
+          "id": "90085",
+          "no": "2",
+          "title": "惠崇春江晚景·其一",
+          "source": "/gushi/songdai/90085/"
+        },
+        {
+          "id": "64747",
+          "no": "3",
+          "title": "三衢道中",
+          "source": "/gushi/songdai/64747/"
+        },
+        {
+          "id": "87424",
+          "no": "4",
+          "title": "燕子",
+          "source": "/kewen/kewen/87424/"
+        },
+        {
+          "id": "73679",
+          "no": "5",
+          "title": "守株待兔",
+          "source": "/wenyanwen/xianqin/73679/"
+        },
+        {
+          "id": "64715",
+          "no": "6",
+          "title": "元日",
+          "source": "/gushi/songdai/64715/"
+        },
+        {
+          "id": "66866",
+          "no": "7",
+          "title": "清明",
+          "source": "/gushi/tangdai/66866/"
+        },
+        {
+          "id": "11248",
+          "no": "8",
+          "title": "九月九日忆山东兄弟",
+          "source": "/gushi/tangdai/11248/"
+        },
+        {
+          "id": "87409",
+          "no": "9",
+          "title": "花钟",
+          "source": "/kewen/kewen/87409/"
+        },
+        {
+          "id": "87400",
+          "no": "10",
+          "title": "童年的水墨画",
+          "source": "/kewen/kewen/87400/"
+        },
+        {
+          "id": "87394",
+          "no": "11",
+          "title": "火烧云",
+          "source": "/kewen/kewen/87394/"
+        }
+      ]
+    },
+    {
+      "id": "g4a",
+      "grade": "四年级",
+      "term": "上册",
+      "shortTitle": "四年级上册",
+      "title": "四年级上册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3281/",
+      "articleCount": 10,
+      "articles": [
+        {
+          "id": "88007",
+          "no": "1",
+          "title": "观潮",
+          "source": "/kewen/kewen/88007/"
+        },
+        {
+          "id": "88008",
+          "no": "2",
+          "title": "走月亮",
+          "source": "/kewen/kewen/88008/"
+        },
+        {
+          "id": "25902",
+          "no": "3",
+          "title": "暮江吟",
+          "source": "/gushi/tangdai/25902/"
+        },
+        {
+          "id": "64729",
+          "no": "4",
+          "title": "题西林壁",
+          "source": "/gushi/songdai/64729/"
+        },
+        {
+          "id": "66614",
+          "no": "5",
+          "title": "雪梅·其一",
+          "source": "/gushi/songdai/66614/"
+        },
+        {
+          "id": "90132",
+          "no": "6",
+          "title": "精卫填海（小学课文版）",
+          "source": "/wenyanwen/xianqin/90132/"
+        },
+        {
+          "id": "66494",
+          "no": "7",
+          "title": "出塞",
+          "source": "/gushi/tangdai/66494/"
+        },
+        {
+          "id": "66470",
+          "no": "8",
+          "title": "凉州词·其一",
+          "source": "/gushi/tangdai/66470/"
+        },
+        {
+          "id": "66582",
+          "no": "9",
+          "title": "夏日绝句",
+          "source": "/gushi/songdai/66582/"
+        },
+        {
+          "id": "82517",
+          "no": "10",
+          "title": "王戎不取道旁李",
+          "source": "/wenyanwen/nanbeichao/82517/"
+        }
+      ]
+    },
+    {
+      "id": "g4b",
+      "grade": "四年级",
+      "term": "下册",
+      "shortTitle": "四年级下册",
+      "title": "四年级下册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3282/",
+      "articleCount": 10,
+      "articles": [
+        {
+          "id": "66834",
+          "no": "1",
+          "title": "四时田园杂兴·其二十五",
+          "source": "/gushi/songdai/66834/"
+        },
+        {
+          "id": "66597",
+          "no": "2",
+          "title": "宿新市徐公店",
+          "source": "/gushi/songdai/66597/"
+        },
+        {
+          "id": "55899",
+          "no": "3",
+          "title": "清平乐·村居",
+          "source": "/ci/songdai/55899/"
+        },
+        {
+          "id": "87986",
+          "no": "4",
+          "title": "短诗三首",
+          "source": "/kewen/kewen/87986/"
+        },
+        {
+          "id": "87987",
+          "no": "5",
+          "title": "绿",
+          "source": "/kewen/kewen/87987/"
+        },
+        {
+          "id": "75745",
+          "no": "6",
+          "title": "囊萤夜读",
+          "source": "/wenyanwen/tangdai/75745/"
+        },
+        {
+          "id": "83806",
+          "no": "7",
+          "title": "铁杵成针",
+          "source": "/wenyanwen/songdai/83806/"
+        },
+        {
+          "id": "66469",
+          "no": "8",
+          "title": "芙蓉楼送辛渐",
+          "source": "/gushi/tangdai/66469/"
+        },
+        {
+          "id": "66508",
+          "no": "9",
+          "title": "塞下曲·其三",
+          "source": "/gushi/tangdai/66508/"
+        },
+        {
+          "id": "64803",
+          "no": "10",
+          "title": "墨梅",
+          "source": "/gushi/yuandai/64803/"
+        }
+      ]
+    },
+    {
+      "id": "g5a",
+      "grade": "五年级",
+      "term": "上册",
+      "shortTitle": "五年级上册",
+      "title": "五年级上册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3283/",
+      "articleCount": 10,
+      "articles": [
+        {
+          "id": "88456",
+          "no": "1",
+          "title": "白鹭",
+          "source": "/kewen/kewen/88456/"
+        },
+        {
+          "id": "64762",
+          "no": "2",
+          "title": "示儿",
+          "source": "/gushi/songdai/64762/"
+        },
+        {
+          "id": "66598",
+          "no": "3",
+          "title": "题临安邸",
+          "source": "/gushi/songdai/66598/"
+        },
+        {
+          "id": "66669",
+          "no": "4",
+          "title": "己亥杂诗·九州生气恃风雷",
+          "source": "/gushi/qingdai/66669/"
+        },
+        {
+          "id": "86576",
+          "no": "5",
+          "title": "少年中国说节选",
+          "source": "/wenyanwen/qingdai/86576/"
+        },
+        {
+          "id": "11107",
+          "no": "6",
+          "title": "山居秋暝",
+          "source": "/gushi/tangdai/11107/"
+        },
+        {
+          "id": "16815",
+          "no": "7",
+          "title": "枫桥夜泊",
+          "source": "/gushi/tangdai/16815/"
+        },
+        {
+          "id": "66377",
+          "no": "8",
+          "title": "长相思·山一程",
+          "source": "/ci/qingdai/66377/"
+        },
+        {
+          "id": "88476",
+          "no": "9",
+          "title": "四季之美",
+          "source": "/kewen/kewen/88476/"
+        },
+        {
+          "id": "86403",
+          "no": "10",
+          "title": "古人谈读书",
+          "source": "/kewen/kewen/86403/"
+        }
+      ]
+    },
+    {
+      "id": "g5b",
+      "grade": "五年级",
+      "term": "下册",
+      "shortTitle": "五年级下册",
+      "title": "五年级下册必背课文",
+      "sourceUrl": "https://www.cngwzj.com/heji/3284/",
+      "articleCount": 8,
+      "articles": [
+        {
+          "id": "64768",
+          "no": "1",
+          "title": "四时田园杂兴·其三十一",
+          "source": "/gushi/songdai/64768/"
+        },
+        {
+          "id": "66915",
+          "no": "2",
+          "title": "稚子弄冰",
+          "source": "/gushi/songdai/66915/"
+        },
+        {
+          "id": "66835",
+          "no": "3",
+          "title": "村晚",
+          "source": "/gushi/songdai/66835/"
+        },
+        {
+          "id": "66827",
+          "no": "4",
+          "title": "从军行七首·其四",
+          "source": "/gushi/tangdai/66827/"
+        },
+        {
+          "id": "90082",
+          "no": "5",
+          "title": "秋夜将晓出篱门迎凉有感·其一",
+          "source": "/gushi/songdai/90082/"
+        },
+        {
+          "id": "15752",
+          "no": "6",
+          "title": "闻官军收河南河北",
+          "source": "/gushi/tangdai/15752/"
+        },
+        {
+          "id": "73680",
+          "no": "7",
+          "title": "自相矛盾",
+          "source": "/wenyanwen/xianqin/73680/"
+        },
+        {
+          "id": "67772",
+          "no": "8",
+          "title": "杨氏之子",
+          "source": "/wenyanwen/nanbeichao/67772/"
+        }
+      ]
+    }
+  ]
+}

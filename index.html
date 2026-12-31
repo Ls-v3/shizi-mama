@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#2f7cf6" />
+  <meta name="description" content="面向平板的识字应用：看视频学汉字、双田字格书写与默写对比、小学必背课文注音阅读与朗读。" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="识字乐园" />
+  <title>识字乐园 · 中华 3000 字</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="" class="brand-icon" />
+      <div class="brand-text">
+        <strong>识字乐园</strong>
+        <span>中华 3000 字 · 学 · 写 · 读</span>
+      </div>
+    </div>
+
+    <nav class="tabbar" role="tablist" aria-label="功能切换">
+      <button type="button" class="tab active" data-view="learn" role="tab" aria-selected="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21V5.5Z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M8 7.5h8"/><path d="M8 11h5"/></svg>
+        学
+      </button>
+      <button type="button" class="tab" data-view="write" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16.5 15.5 7a2.1 2.1 0 0 1 3 3L9 19.5 6 20l.5-3.5Z"/><path d="M14 8.5l2.5 2.5"/></svg>
+        写
+      </button>
+      <button type="button" class="tab" data-view="read" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10.4 5.1 8.3 4.5 4 4.5v14c4.3 0 6.4.6 8 2 1.6-1.4 3.7-2 8-2v-14c-4.3 0-6.4.6-8 2Z"/><path d="M12 6.5v14"/><path d="M7 8.5h2.5M7 12h2.5M14.5 8.5H17M14.5 12H17"/></svg>
+        读
+      </button>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" id="btn-settings" class="icon-btn" title="设置" aria-label="设置">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.09A1.7 1.7 0 0 0 8.9 19.3a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.7 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.09A1.7 1.7 0 0 0 4.7 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.7h.09A1.7 1.7 0 0 0 10.1 3.14V3a2 2 0 1 1 4 0v.09A1.7 1.7 0 0 0 15.1 4.7a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.09a1.7 1.7 0 0 0 1.56 1.03H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.51.72Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="view" id="view-learn" data-view="learn">
+      <button type="button" class="dir-drawer-toggle" id="btn-learn-dir-toggle" aria-label="展开课程目录" aria-expanded="false" title="展开课程目录" data-tip="展开课程目录">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>
+        <span>目录</span>
+      </button>
+      <div class="dir-backdrop" id="learn-dir-backdrop" hidden></div>
+      <div class="learn-grid">
+        <aside class="course-column" aria-label="课程目录">
+          <div class="course-overview">
+            <p id="course-meta">正在加载课程…</p>
+            <div class="overview-actions">
+              <span class="pill" id="learn-pill">—</span>
+              <button type="button" class="icon-btn panel-toggle" id="btn-collapse-all" aria-label="全部收起" title="全部收起" data-tip="全部收起">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 14 5-5 5 5"/><path d="m7 9 5-5 5 5"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="course-stack" id="course-stack"></div>
+        </aside>
+
+        <div class="learn-main">
+          <article class="card video-card">
+            <div class="lesson-head">
+              <h1 class="lesson-title">
+                <span id="lesson-hanzi">火</span>
+                <span class="lesson-pinyin" id="lesson-pinyin">huǒ</span>
+              </h1>
+              <button type="button" class="guide-btn" id="btn-go-write" aria-label="去写「火」" title="去写「火」" data-tip="去写「火」">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 16.5 15.5 7a2.1 2.1 0 0 1 3 3L9 19.5 6 20l.5-3.5Z"/><path d="M14 8.5l2.5 2.5"/></svg>
+              </button>
+            </div>
+
+            <div class="video-frame" id="video-frame"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-write" data-view="write" hidden>
+      <div class="write-top">
+        <button type="button" class="guide-btn back-guide" id="btn-write-learn" aria-label="回去看视频" title="回去看视频" data-tip="回去看视频">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 18-6-6 6-6"/></svg>
+        </button>
+        <div class="write-heading">
+          <div class="eyebrow" id="write-eyebrow">书写 · 默写</div>
+          <div class="write-title-line">
+            <span class="title-char-wrap" id="write-char-wrap">
+              <span class="char-big" id="write-char">火</span>
+              <span class="char-pinyin" id="write-pinyin">huǒ</span>
+            </span>
+            <span class="stroke-count" id="write-stroke-count">— 画</span>
+          </div>
+        </div>
+        <div class="card status-card compact write-guide" id="write-status-card" data-kind="info">
+          <div class="status-head">
+            <span class="status-dot"></span>
+            <strong id="write-status-title">准备开始</strong>
+            <span class="progress-label" id="write-progress-label">0 / 0 画</span>
+          </div>
+          <p class="status-text" id="write-status-text">跟着左边演示，在右边写一遍。</p>
+          <div class="progress-track"><div class="progress-fill" id="write-progress-fill"></div></div>
+        </div>
+        <div class="write-tools">
+          <button type="button" class="guide-btn eye-toggle" id="btn-write-mode" aria-label="当前看字描红，点击切换为不看默写" title="看（描红）· 点击切换为不看（默写）" data-tip="点击切换为默写（不看）">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="eyeSclera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.68" stop-color="#eef5f9"/><stop offset="1" stop-color="#c3d4e0"/></linearGradient><radialGradient id="eyeIris" cx="0.42" cy="0.4" r="0.66"><stop offset="0" stop-color="#8fdcf7"/><stop offset="0.42" stop-color="#2f8dc9"/><stop offset="0.8" stop-color="#154f80"/><stop offset="1" stop-color="#08283f"/></radialGradient><clipPath id="eyeClip"><path d="M5 32C11 19 20 13 32 13s21 6 27 19c-6 13-15 19-27 19S11 45 5 32Z"/></clipPath></defs><path d="M5 32C11 19 20 13 32 13s21 6 27 19c-6 13-15 19-27 19S11 45 5 32Z" fill="url(#eyeSclera)"/><g clip-path="url(#eyeClip)"><circle cx="32" cy="33" r="14" fill="url(#eyeIris)"/><circle cx="32" cy="33" r="14" fill="none" stroke="#082033" stroke-opacity="0.6" stroke-width="1.2"/><circle cx="32" cy="33" r="6.6" fill="#06111c"/><circle cx="27.6" cy="28.2" r="3.2" fill="#ffffff" fill-opacity="0.95"/><circle cx="37" cy="37.6" r="1.6" fill="#c9edff" fill-opacity="0.8"/><path d="M5 32C11 19 20 13 32 13s21 6 27 19c-7-5-16-9-27-9S12 27 5 32Z" fill="#10202d" fill-opacity="0.3"/><path d="M5 32c6 13 15 19 27 19s21-6 27-19c-6 9-15 14-27 14S11 41 5 32Z" fill="#10202d" fill-opacity="0.14"/></g><path d="M5 32C11 19 20 13 32 13s21 6 27 19" fill="none" stroke="#17324a" stroke-width="2.8" stroke-linecap="round"/><path d="M7 34c7 11 15 16 25 16s18-5 25-16" fill="none" stroke="#17324a" stroke-opacity="0.5" stroke-width="1.7" stroke-linecap="round"/><path d="M12 23 8 17M20 16.5 18 10.5M32 14V8M44 16.5 46 10.5M52 23l4-6" fill="none" stroke="#17324a" stroke-width="2.1" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="write-primary" hidden>
+          <div class="guide-caption" id="write-guide-caption" hidden>下一个字</div>
+          <button type="button" class="guide-btn idle" id="btn-write-next" aria-label="下一个字" title="下一个字" data-tip="下一个字">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="write-stage">
+        <div class="card board-card">
+          <div class="dual-grid" id="write-hanzi-board">
+            <div class="dual-cell">
+              <div class="tian-grid" id="write-left-grid">
+                <div class="tian-inner" id="write-left-host"></div>
+              </div>
+              <span class="dual-label" id="write-left-label">规范演示</span>
+            </div>
+            <div class="dual-cell">
+              <div class="tian-grid" id="write-right-grid">
+                <div class="tian-inner" id="write-right-host"></div>
+              </div>
+              <span class="dual-label" id="write-right-label">我来写</span>
+            </div>
+          </div>
+          <div class="pinyin-board" id="pinyin-board" hidden>
+            <div class="pinyin-row-wrap">
+              <div class="pinyin-row" id="pinyin-top-row">
+                <svg class="pinyin-glyphs" id="pinyin-top-glyphs" aria-hidden="true"></svg>
+                <svg class="pinyin-strokes" id="pinyin-top-strokes" aria-hidden="true"></svg>
+              </div>
+              <span class="dual-label" id="pinyin-top-label">规范演示</span>
+            </div>
+            <div class="pinyin-row-wrap">
+              <div class="pinyin-row" id="pinyin-bottom-row">
+                <svg class="pinyin-glyphs" id="pinyin-bottom-glyphs" aria-hidden="true"></svg>
+                <svg class="pinyin-strokes" id="pinyin-bottom-strokes" aria-hidden="true"></svg>
+              </div>
+              <span class="dual-label" id="pinyin-bottom-label">我来写</span>
+            </div>
+          </div>
+          <div class="board-actions" role="group" aria-label="书写辅助工具">
+            <button type="button" class="icon-action" id="btn-write-reset" aria-label="重写" title="重写" data-tip="重写">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.6"/><path d="M20 5v6h-6"/></svg>
+            </button>
+            <button type="button" class="finish-btn" id="btn-write-finish" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              <span>写好了</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="view-read" data-view="read" hidden>
+      <button type="button" class="dir-drawer-toggle" id="btn-read-dir-toggle" aria-label="展开文章目录" aria-expanded="false" title="展开文章目录" data-tip="展开文章目录">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h10"/></svg>
+        <span>目录</span>
+      </button>
+      <div class="dir-backdrop" id="read-dir-backdrop" hidden></div>
+      <div class="read-grid">
+        <aside class="read-column" aria-label="课文目录">
+          <div class="read-overview">
+            <p id="read-meta">小学必背课文 · 按年级选择</p>
+            <div class="overview-actions">
+              <span class="pill" id="read-pill">—</span>
+              <button type="button" class="icon-btn panel-toggle" id="btn-read-collapse-all" aria-label="全部收起" title="全部收起" data-tip="全部收起">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 14 5-5 5 5"/><path d="m7 9 5-5 5 5"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="read-directory" id="read-directory" aria-label="年级与课文列表"></div>
+        </aside>
+
+        <div class="read-main">
+          <article class="card read-card">
+            <div class="read-empty" id="read-empty">
+              <span class="read-empty-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.4 5.1 8.3 4.5 4 4.5v14c4.3 0 6.4.6 8 2 1.6-1.4 3.7-2 8-2v-14c-4.3 0-6.4.6-8 2Z"/><path d="M12 6.5v14"/></svg>
+              </span>
+              <strong>选择一篇课文开始阅读</strong>
+              <p>展开左侧年级目录，点击文章标题；点击汉字朗读单字，点击标点或空白朗读整句。</p>
+            </div>
+            <div class="read-content" id="read-content" hidden>
+              <div class="read-toolbar">
+                <div class="read-heading">
+                  <div class="eyebrow" id="read-eyebrow">—</div>
+                  <h1 id="read-title">—</h1>
+                </div>
+                <div class="read-actions">
+                  <button type="button" class="read-tool-btn" id="btn-read-pinyin" aria-pressed="false" title="隐藏拼音" data-tip="隐藏拼音">
+                    <svg class="read-eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6.2 5.5 12 5.5 21.5 12 21.5 12 17.8 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg class="read-eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5c2.6 3.3 5.6 5 9 5s6.4-1.7 9-5"/><path d="M5.5 13.5 3.5 17"/><path d="M12 14.7V19"/><path d="M18.5 13.5l2 3.5"/></svg>
+                    <span>隐藏拼音</span>
+                  </button>
+                  <button type="button" class="read-tool-btn read-icon-btn" id="btn-read-fullscreen" aria-label="全屏显示文章" aria-pressed="false" title="全屏显示" data-tip="全屏显示">
+                    <svg class="read-fs-enter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg>
+                    <svg class="read-fs-exit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4"/><path d="M15 4v5h5"/><path d="M9 20v-5H4"/><path d="M15 20v-5h5"/></svg>
+                  </button>
+                </div>
+              </div>
+              <div class="read-article" id="read-article"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal" id="settings-modal" hidden>
+    <div class="modal-backdrop" data-close="settings"></div>
+    <div class="modal-panel settings-panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="modal-head">
+        <div>
+          <div class="eyebrow">本机设置</div>
+          <h2 id="settings-title">设置</h2>
+        </div>
+        <button type="button" class="icon-btn" id="btn-settings-close" aria-label="关闭设置">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="settings-row"><span>当前课程</span><strong id="settings-course">—</strong></div>
+      <div class="settings-row"><span>学习位置</span><strong id="settings-position">—</strong></div>
+      <div class="settings-row"><span>数据保存</span><span>仅保存在本设备浏览器</span></div>
+      <div class="settings-actions">
+        <button type="button" class="ghost-btn" id="btn-clear-progress">清空学习进度</button>
+      </div>
+      <p class="config-tip">课程与视频说明见项目根目录的 README.md。</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    if (location.protocol === 'file:') document.write('<script src="data/offline-data.js"><\/script>');
+  </script>
+  <script src="vendor/hanzi-writer.min.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/dual-board.js"></script>
+  <script src="js/pinyin-board.js"></script>
+  <script src="js/read.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

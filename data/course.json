@@ -1,0 +1,3103 @@
+{
+  "name": "中华 3000 字 · 识字乐园",
+  "description": "拼音 13 集（视频位于 拼音视频/，可用 npm run sync:pinyin 按文件名自动重新生成，每课 3～5 个拼音字母）与 180 集汉字课程。视频按“分组 → 集合 → 视频文件/片段”的配置读取。",
+  "groups": [
+    {
+      "id": "pinyin",
+      "title": "拼音",
+      "type": "pinyin",
+      "hint": "先学拼音，再学汉字",
+      "lessons": [
+        {
+          "id": "P001",
+          "episode": 1,
+          "title": "a o e",
+          "letters": [
+            "a",
+            "o",
+            "e"
+          ],
+          "video": {
+            "file": "拼音视频/1.a o e.mp4",
+            "start": 0,
+            "end": 1161.5
+          }
+        },
+        {
+          "id": "P002",
+          "episode": 2,
+          "title": "i u ü",
+          "letters": [
+            "i",
+            "u",
+            "ü"
+          ],
+          "video": {
+            "file": "拼音视频/2.i u v.mp4",
+            "start": 0,
+            "end": 1560.94
+          }
+        },
+        {
+          "id": "P003",
+          "episode": 3,
+          "title": "b p m f",
+          "letters": [
+            "b",
+            "p",
+            "m",
+            "f"
+          ],
+          "video": {
+            "file": "拼音视频/3.b p m f.mp4",
+            "start": 0,
+            "end": 879.08
+          }
+        },
+        {
+          "id": "P004",
+          "episode": 4,
+          "title": "d t n l",
+          "letters": [
+            "d",
+            "t",
+            "n",
+            "l"
+          ],
+          "video": {
+            "file": "拼音视频/4.d t n l.mp4",
+            "start": 0,
+            "end": 776.08
+          }
+        },
+        {
+          "id": "P005",
+          "episode": 5,
+          "title": "g k h",
+          "letters": [
+            "g",
+            "k",
+            "h"
+          ],
+          "video": {
+            "file": "拼音视频/5.g k h.mp4",
+            "start": 0,
+            "end": 772.5
+          }
+        },
+        {
+          "id": "P006",
+          "episode": 6,
+          "title": "j q x",
+          "letters": [
+            "j",
+            "q",
+            "x"
+          ],
+          "video": {
+            "file": "拼音视频/6.j q x.mp4",
+            "start": 0,
+            "end": 804.93
+          }
+        },
+        {
+          "id": "P007",
+          "episode": 7,
+          "title": "z c s",
+          "letters": [
+            "z",
+            "c",
+            "s"
+          ],
+          "video": {
+            "file": "拼音视频/7.z c s.mp4",
+            "start": 0,
+            "end": 706.86
+          }
+        },
+        {
+          "id": "P008",
+          "episode": 8,
+          "title": "zh ch sh r",
+          "letters": [
+            "zh",
+            "ch",
+            "sh",
+            "r"
+          ],
+          "video": {
+            "file": "拼音视频/8.zh ch sh r.mp4",
+            "start": 0,
+            "end": 555.5
+          }
+        },
+        {
+          "id": "P009",
+          "episode": 9,
+          "title": "ai ei ui",
+          "letters": [
+            "ai",
+            "ei",
+            "ui"
+          ],
+          "video": {
+            "file": "拼音视频/9.ai ei ui.mp4",
+            "start": 0,
+            "end": 649.14
+          }
+        },
+        {
+          "id": "P010",
+          "episode": 10,
+          "title": "ao ou iu",
+          "letters": [
+            "ao",
+            "ou",
+            "iu"
+          ],
+          "video": {
+            "file": "拼音视频/10.ao ou iu.mp4",
+            "start": 0,
+            "end": 458.08
+          }
+        },
+        {
+          "id": "P011",
+          "episode": 11,
+          "title": "ie üe er",
+          "letters": [
+            "ie",
+            "üe",
+            "er"
+          ],
+          "video": {
+            "file": "拼音视频/11.ie üe er.mp4",
+            "start": 0,
+            "end": 449.1
+          }
+        },
+        {
+          "id": "P012",
+          "episode": 12,
+          "title": "an en in un ün",
+          "letters": [
+            "an",
+            "en",
+            "in",
+            "un",
+            "ün"
+          ],
+          "video": {
+            "file": "拼音视频/12.an en in un ün.mp4",
+            "start": 0,
+            "end": 679.07
+          }
+        },
+        {
+          "id": "P013",
+          "episode": 13,
+          "title": "ang eng ing ong",
+          "letters": [
+            "ang",
+            "eng",
+            "ing",
+            "ong"
+          ],
+          "video": {
+            "file": "拼音视频/13.ang eng ing ong.mp4",
+            "start": 0,
+            "end": 446.14
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanzi",
+      "title": "汉字",
+      "type": "hanzi",
+      "hint": "中华 3000 字",
+      "lessons": [
+        {
+          "id": "L001",
+          "episode": 1,
+          "title": "火",
+          "hanzi": [
+            "火"
+          ],
+          "pinyin": [
+            "huǒ"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 0,
+            "end": 81
+          }
+        },
+        {
+          "id": "L002",
+          "episode": 2,
+          "title": "牛",
+          "hanzi": [
+            "牛"
+          ],
+          "pinyin": [
+            "niú"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 90,
+            "end": 164
+          }
+        },
+        {
+          "id": "L003",
+          "episode": 3,
+          "title": "采",
+          "hanzi": [
+            "采"
+          ],
+          "pinyin": [
+            "cǎi"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 172,
+            "end": 232
+          }
+        },
+        {
+          "id": "L004",
+          "episode": 4,
+          "title": "天",
+          "hanzi": [
+            "天"
+          ],
+          "pinyin": [
+            "tiān"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 241,
+            "end": 296
+          }
+        },
+        {
+          "id": "L005",
+          "episode": 5,
+          "title": "莫",
+          "hanzi": [
+            "莫"
+          ],
+          "pinyin": [
+            "mò"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 305,
+            "end": 392
+          }
+        },
+        {
+          "id": "L006",
+          "episode": 6,
+          "title": "朝",
+          "hanzi": [
+            "朝"
+          ],
+          "pinyin": [
+            "zhāo"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 400,
+            "end": 468
+          }
+        },
+        {
+          "id": "L007",
+          "episode": 7,
+          "title": "上",
+          "hanzi": [
+            "上"
+          ],
+          "pinyin": [
+            "shàng"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 476,
+            "end": 535
+          }
+        },
+        {
+          "id": "L008",
+          "episode": 8,
+          "title": "下",
+          "hanzi": [
+            "下"
+          ],
+          "pinyin": [
+            "xià"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 544,
+            "end": 606
+          }
+        },
+        {
+          "id": "L009",
+          "episode": 9,
+          "title": "东",
+          "hanzi": [
+            "东"
+          ],
+          "pinyin": [
+            "dōng"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 614,
+            "end": 671
+          }
+        },
+        {
+          "id": "L010",
+          "episode": 10,
+          "title": "丝",
+          "hanzi": [
+            "丝"
+          ],
+          "pinyin": [
+            "sī"
+          ],
+          "video": {
+            "file": "识字视频/001-010.mp4",
+            "start": 689,
+            "end": 761
+          }
+        },
+        {
+          "id": "L011",
+          "episode": 11,
+          "title": "中",
+          "hanzi": [
+            "中"
+          ],
+          "pinyin": [
+            "zhōng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 0,
+            "end": 64
+          }
+        },
+        {
+          "id": "L012",
+          "episode": 12,
+          "title": "乳",
+          "hanzi": [
+            "乳"
+          ],
+          "pinyin": [
+            "rǔ"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 78,
+            "end": 135
+          }
+        },
+        {
+          "id": "L013",
+          "episode": 13,
+          "title": "云",
+          "hanzi": [
+            "云"
+          ],
+          "pinyin": [
+            "yún"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 143,
+            "end": 205
+          }
+        },
+        {
+          "id": "L014",
+          "episode": 14,
+          "title": "井",
+          "hanzi": [
+            "井"
+          ],
+          "pinyin": [
+            "jǐng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 213,
+            "end": 270
+          }
+        },
+        {
+          "id": "L015",
+          "episode": 15,
+          "title": "交",
+          "hanzi": [
+            "交"
+          ],
+          "pinyin": [
+            "jiāo"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 275,
+            "end": 329
+          }
+        },
+        {
+          "id": "L016",
+          "episode": 16,
+          "title": "人",
+          "hanzi": [
+            "人"
+          ],
+          "pinyin": [
+            "rén"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 337,
+            "end": 405
+          }
+        },
+        {
+          "id": "L017",
+          "episode": 17,
+          "title": "从",
+          "hanzi": [
+            "从"
+          ],
+          "pinyin": [
+            "cóng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 415,
+            "end": 477
+          }
+        },
+        {
+          "id": "L018",
+          "episode": 18,
+          "title": "仓",
+          "hanzi": [
+            "仓"
+          ],
+          "pinyin": [
+            "cāng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 486,
+            "end": 553
+          }
+        },
+        {
+          "id": "L019",
+          "episode": 19,
+          "title": "令",
+          "hanzi": [
+            "令"
+          ],
+          "pinyin": [
+            "lìng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 566,
+            "end": 634
+          }
+        },
+        {
+          "id": "L020",
+          "episode": 20,
+          "title": "儿",
+          "hanzi": [
+            "儿"
+          ],
+          "pinyin": [
+            "ér"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 644,
+            "end": 713
+          }
+        },
+        {
+          "id": "L021",
+          "episode": 21,
+          "title": "光",
+          "hanzi": [
+            "光"
+          ],
+          "pinyin": [
+            "guāng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 720,
+            "end": 774
+          }
+        },
+        {
+          "id": "L022",
+          "episode": 22,
+          "title": "典",
+          "hanzi": [
+            "典"
+          ],
+          "pinyin": [
+            "diǎn"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 782,
+            "end": 845
+          }
+        },
+        {
+          "id": "L023",
+          "episode": 23,
+          "title": "内",
+          "hanzi": [
+            "内"
+          ],
+          "pinyin": [
+            "nèi"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 855,
+            "end": 923
+          }
+        },
+        {
+          "id": "L024",
+          "episode": 24,
+          "title": "册",
+          "hanzi": [
+            "册"
+          ],
+          "pinyin": [
+            "cè"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 933,
+            "end": 999
+          }
+        },
+        {
+          "id": "L025",
+          "episode": 25,
+          "title": "并",
+          "hanzi": [
+            "并"
+          ],
+          "pinyin": [
+            "bìng"
+          ],
+          "video": {
+            "file": "识字视频/011-025.mp4",
+            "start": 1011,
+            "end": 1080
+          }
+        },
+        {
+          "id": "L026",
+          "episode": 26,
+          "title": "刀",
+          "hanzi": [
+            "刀"
+          ],
+          "pinyin": [
+            "dāo"
+          ],
+          "video": {
+            "file": "识字视频/026-029.mp4",
+            "start": 0,
+            "end": 73
+          }
+        },
+        {
+          "id": "L027",
+          "episode": 27,
+          "title": "力",
+          "hanzi": [
+            "力"
+          ],
+          "pinyin": [
+            "lì"
+          ],
+          "video": {
+            "file": "识字视频/026-029.mp4",
+            "start": 78,
+            "end": 148
+          }
+        },
+        {
+          "id": "L028",
+          "episode": 28,
+          "title": "勺",
+          "hanzi": [
+            "勺"
+          ],
+          "pinyin": [
+            "sháo"
+          ],
+          "video": {
+            "file": "识字视频/026-029.mp4",
+            "start": 156,
+            "end": 222
+          }
+        },
+        {
+          "id": "L029",
+          "episode": 29,
+          "title": "包",
+          "hanzi": [
+            "包"
+          ],
+          "pinyin": [
+            "bāo"
+          ],
+          "video": {
+            "file": "识字视频/026-029.mp4",
+            "start": 229,
+            "end": 314
+          }
+        },
+        {
+          "id": "L030",
+          "episode": 30,
+          "title": "化",
+          "hanzi": [
+            "化"
+          ],
+          "pinyin": [
+            "huà"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 0,
+            "end": 78
+          }
+        },
+        {
+          "id": "L031",
+          "episode": 31,
+          "title": "北",
+          "hanzi": [
+            "北"
+          ],
+          "pinyin": [
+            "běi"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 87,
+            "end": 159
+          }
+        },
+        {
+          "id": "L032",
+          "episode": 32,
+          "title": "匚",
+          "hanzi": [
+            "匚"
+          ],
+          "pinyin": [
+            "fāng"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 169,
+            "end": 235
+          }
+        },
+        {
+          "id": "L033",
+          "episode": 33,
+          "title": "卉",
+          "hanzi": [
+            "卉"
+          ],
+          "pinyin": [
+            "huì"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 243,
+            "end": 307
+          }
+        },
+        {
+          "id": "L034",
+          "episode": 34,
+          "title": "南",
+          "hanzi": [
+            "南"
+          ],
+          "pinyin": [
+            "nán"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 316,
+            "end": 384
+          }
+        },
+        {
+          "id": "L035",
+          "episode": 35,
+          "title": "卩",
+          "hanzi": [
+            "卩"
+          ],
+          "pinyin": [
+            "jié"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 394,
+            "end": 462
+          }
+        },
+        {
+          "id": "L036",
+          "episode": 36,
+          "title": "厂",
+          "hanzi": [
+            "厂"
+          ],
+          "pinyin": [
+            "chǎng"
+          ],
+          "video": {
+            "file": "识字视频/030-036.mp4",
+            "start": 470,
+            "end": 534
+          }
+        },
+        {
+          "id": "L037",
+          "episode": 37,
+          "title": "去",
+          "hanzi": [
+            "去"
+          ],
+          "pinyin": [
+            "qù"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 0,
+            "end": 64
+          }
+        },
+        {
+          "id": "L038",
+          "episode": 38,
+          "title": "又",
+          "hanzi": [
+            "又"
+          ],
+          "pinyin": [
+            "yòu"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 73,
+            "end": 153
+          }
+        },
+        {
+          "id": "L039",
+          "episode": 39,
+          "title": "口",
+          "hanzi": [
+            "口"
+          ],
+          "pinyin": [
+            "kǒu"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 162,
+            "end": 222
+          }
+        },
+        {
+          "id": "L040",
+          "episode": 40,
+          "title": "右",
+          "hanzi": [
+            "右"
+          ],
+          "pinyin": [
+            "yòu"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 231,
+            "end": 294
+          }
+        },
+        {
+          "id": "L041",
+          "episode": 41,
+          "title": "叶",
+          "hanzi": [
+            "叶"
+          ],
+          "pinyin": [
+            "yè"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 305,
+            "end": 363
+          }
+        },
+        {
+          "id": "L042",
+          "episode": 42,
+          "title": "名",
+          "hanzi": [
+            "名"
+          ],
+          "pinyin": [
+            "míng"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 374,
+            "end": 441
+          }
+        },
+        {
+          "id": "L043",
+          "episode": 43,
+          "title": "向",
+          "hanzi": [
+            "向"
+          ],
+          "pinyin": [
+            "xiàng"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 452,
+            "end": 526
+          }
+        },
+        {
+          "id": "L044",
+          "episode": 44,
+          "title": "国",
+          "hanzi": [
+            "国"
+          ],
+          "pinyin": [
+            "guó"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 527,
+            "end": 588
+          }
+        },
+        {
+          "id": "L045",
+          "episode": 45,
+          "title": "土",
+          "hanzi": [
+            "土"
+          ],
+          "pinyin": [
+            "tǔ"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 603,
+            "end": 669
+          }
+        },
+        {
+          "id": "L046",
+          "episode": 46,
+          "title": "壴",
+          "hanzi": [
+            "壴"
+          ],
+          "pinyin": [
+            "zhù"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 680,
+            "end": 754
+          }
+        },
+        {
+          "id": "L047",
+          "episode": 47,
+          "title": "夕",
+          "hanzi": [
+            "夕"
+          ],
+          "pinyin": [
+            "xī"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 764,
+            "end": 836
+          }
+        },
+        {
+          "id": "L048",
+          "episode": 48,
+          "title": "外",
+          "hanzi": [
+            "外"
+          ],
+          "pinyin": [
+            "wài"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 847,
+            "end": 913
+          }
+        },
+        {
+          "id": "L049",
+          "episode": 49,
+          "title": "多",
+          "hanzi": [
+            "多"
+          ],
+          "pinyin": [
+            "duō"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 929,
+            "end": 996
+          }
+        },
+        {
+          "id": "L050",
+          "episode": 50,
+          "title": "大",
+          "hanzi": [
+            "大"
+          ],
+          "pinyin": [
+            "dà"
+          ],
+          "video": {
+            "file": "识字视频/037-050.mp4",
+            "start": 1006,
+            "end": 1064
+          }
+        },
+        {
+          "id": "L051",
+          "episode": 51,
+          "title": "夫",
+          "hanzi": [
+            "夫"
+          ],
+          "pinyin": [
+            "fū"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 0,
+            "end": 63
+          }
+        },
+        {
+          "id": "L052",
+          "episode": 52,
+          "title": "夭",
+          "hanzi": [
+            "夭"
+          ],
+          "pinyin": [
+            "yāo"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 73,
+            "end": 131
+          }
+        },
+        {
+          "id": "L053",
+          "episode": 53,
+          "title": "央",
+          "hanzi": [
+            "央"
+          ],
+          "pinyin": [
+            "yāng"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 141,
+            "end": 211
+          }
+        },
+        {
+          "id": "L054",
+          "episode": 54,
+          "title": "夹",
+          "hanzi": [
+            "夹"
+          ],
+          "pinyin": [
+            "jiā"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 221,
+            "end": 283
+          }
+        },
+        {
+          "id": "L055",
+          "episode": 55,
+          "title": "女",
+          "hanzi": [
+            "女"
+          ],
+          "pinyin": [
+            "nǚ"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 293,
+            "end": 358
+          }
+        },
+        {
+          "id": "L056",
+          "episode": 56,
+          "title": "子",
+          "hanzi": [
+            "子"
+          ],
+          "pinyin": [
+            "zǐ"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 370,
+            "end": 435
+          }
+        },
+        {
+          "id": "L057",
+          "episode": 57,
+          "title": "孕",
+          "hanzi": [
+            "孕"
+          ],
+          "pinyin": [
+            "yùn"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 446,
+            "end": 510
+          }
+        },
+        {
+          "id": "L058",
+          "episode": 58,
+          "title": "孝",
+          "hanzi": [
+            "孝"
+          ],
+          "pinyin": [
+            "xiào"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 521,
+            "end": 584
+          }
+        },
+        {
+          "id": "L059",
+          "episode": 59,
+          "title": "宀",
+          "hanzi": [
+            "宀"
+          ],
+          "pinyin": [
+            "mián"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 595,
+            "end": 662
+          }
+        },
+        {
+          "id": "L060",
+          "episode": 60,
+          "title": "寸",
+          "hanzi": [
+            "寸"
+          ],
+          "pinyin": [
+            "cùn"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 683,
+            "end": 747
+          }
+        },
+        {
+          "id": "L061",
+          "episode": 61,
+          "title": "小",
+          "hanzi": [
+            "小"
+          ],
+          "pinyin": [
+            "xiǎo"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 758,
+            "end": 824
+          }
+        },
+        {
+          "id": "L062",
+          "episode": 62,
+          "title": "少",
+          "hanzi": [
+            "少"
+          ],
+          "pinyin": [
+            "shǎo"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 835,
+            "end": 902
+          }
+        },
+        {
+          "id": "L063",
+          "episode": 63,
+          "title": "尸",
+          "hanzi": [
+            "尸"
+          ],
+          "pinyin": [
+            "shī"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 913,
+            "end": 973
+          }
+        },
+        {
+          "id": "L064",
+          "episode": 64,
+          "title": "山",
+          "hanzi": [
+            "山"
+          ],
+          "pinyin": [
+            "shān"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 983,
+            "end": 1050
+          }
+        },
+        {
+          "id": "L065",
+          "episode": 65,
+          "title": "川",
+          "hanzi": [
+            "川"
+          ],
+          "pinyin": [
+            "chuān"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 1061,
+            "end": 1132
+          }
+        },
+        {
+          "id": "L066",
+          "episode": 66,
+          "title": "州",
+          "hanzi": [
+            "州"
+          ],
+          "pinyin": [
+            "zhōu"
+          ],
+          "video": {
+            "file": "识字视频/051-066.mp4",
+            "start": 1142,
+            "end": 1197
+          }
+        },
+        {
+          "id": "L067",
+          "episode": 67,
+          "title": "工",
+          "hanzi": [
+            "工"
+          ],
+          "pinyin": [
+            "gōng"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 0,
+            "end": 61
+          }
+        },
+        {
+          "id": "L068",
+          "episode": 68,
+          "title": "左",
+          "hanzi": [
+            "左"
+          ],
+          "pinyin": [
+            "zuǒ"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 70,
+            "end": 131
+          }
+        },
+        {
+          "id": "L069",
+          "episode": 69,
+          "title": "巾",
+          "hanzi": [
+            "巾"
+          ],
+          "pinyin": [
+            "jīn"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 140,
+            "end": 217
+          }
+        },
+        {
+          "id": "L070",
+          "episode": 70,
+          "title": "帚",
+          "hanzi": [
+            "帚"
+          ],
+          "pinyin": [
+            "zhǒu"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 226,
+            "end": 308
+          }
+        },
+        {
+          "id": "L071",
+          "episode": 71,
+          "title": "干",
+          "hanzi": [
+            "干"
+          ],
+          "pinyin": [
+            "gàn"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 317,
+            "end": 379
+          }
+        },
+        {
+          "id": "L072",
+          "episode": 72,
+          "title": "广",
+          "hanzi": [
+            "广"
+          ],
+          "pinyin": [
+            "guǎng"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 389,
+            "end": 454
+          }
+        },
+        {
+          "id": "L073",
+          "episode": 73,
+          "title": "廾",
+          "hanzi": [
+            "廾"
+          ],
+          "pinyin": [
+            "gǒng"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 462,
+            "end": 535
+          }
+        },
+        {
+          "id": "L074",
+          "episode": 74,
+          "title": "弓",
+          "hanzi": [
+            "弓"
+          ],
+          "pinyin": [
+            "gōng"
+          ],
+          "video": {
+            "file": "识字视频/067-074.mp4",
+            "start": 545,
+            "end": 621
+          }
+        },
+        {
+          "id": "L075",
+          "episode": 75,
+          "title": "彳",
+          "hanzi": [
+            "彳"
+          ],
+          "pinyin": [
+            "chì"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 0,
+            "end": 85
+          }
+        },
+        {
+          "id": "L076",
+          "episode": 76,
+          "title": "心",
+          "hanzi": [
+            "心"
+          ],
+          "pinyin": [
+            "xīn"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 95,
+            "end": 171
+          }
+        },
+        {
+          "id": "L077",
+          "episode": 77,
+          "title": "戈",
+          "hanzi": [
+            "戈"
+          ],
+          "pinyin": [
+            "gē"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 181,
+            "end": 244
+          }
+        },
+        {
+          "id": "L078",
+          "episode": 78,
+          "title": "戎",
+          "hanzi": [
+            "戎"
+          ],
+          "pinyin": [
+            "róng"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 253,
+            "end": 323
+          }
+        },
+        {
+          "id": "L079",
+          "episode": 79,
+          "title": "我",
+          "hanzi": [
+            "我"
+          ],
+          "pinyin": [
+            "wǒ"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 332,
+            "end": 400
+          }
+        },
+        {
+          "id": "L080",
+          "episode": 80,
+          "title": "戒",
+          "hanzi": [
+            "戒"
+          ],
+          "pinyin": [
+            "jiè"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 409,
+            "end": 472
+          }
+        },
+        {
+          "id": "L081",
+          "episode": 81,
+          "title": "户",
+          "hanzi": [
+            "户"
+          ],
+          "pinyin": [
+            "hù"
+          ],
+          "video": {
+            "file": "识字视频/075-081.mp4",
+            "start": 479,
+            "end": 556
+          }
+        },
+        {
+          "id": "L082",
+          "episode": 82,
+          "title": "手",
+          "hanzi": [
+            "手"
+          ],
+          "pinyin": [
+            "shǒu"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 0,
+            "end": 79
+          }
+        },
+        {
+          "id": "L083",
+          "episode": 83,
+          "title": "攵",
+          "hanzi": [
+            "攵"
+          ],
+          "pinyin": [
+            "pū"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 87,
+            "end": 152
+          }
+        },
+        {
+          "id": "L084",
+          "episode": 84,
+          "title": "文",
+          "hanzi": [
+            "文"
+          ],
+          "pinyin": [
+            "wén"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 162,
+            "end": 232
+          }
+        },
+        {
+          "id": "L085",
+          "episode": 85,
+          "title": "斤",
+          "hanzi": [
+            "斤"
+          ],
+          "pinyin": [
+            "jīn"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 239,
+            "end": 314
+          }
+        },
+        {
+          "id": "L086",
+          "episode": 86,
+          "title": "日",
+          "hanzi": [
+            "日"
+          ],
+          "pinyin": [
+            "rì"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 323,
+            "end": 409
+          }
+        },
+        {
+          "id": "L087",
+          "episode": 87,
+          "title": "旦",
+          "hanzi": [
+            "旦"
+          ],
+          "pinyin": [
+            "dàn"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 419,
+            "end": 487
+          }
+        },
+        {
+          "id": "L088",
+          "episode": 88,
+          "title": "早",
+          "hanzi": [
+            "早"
+          ],
+          "pinyin": [
+            "zǎo"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 495,
+            "end": 549
+          }
+        },
+        {
+          "id": "L089",
+          "episode": 89,
+          "title": "明",
+          "hanzi": [
+            "明"
+          ],
+          "pinyin": [
+            "míng"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 570,
+            "end": 637
+          }
+        },
+        {
+          "id": "L090",
+          "episode": 90,
+          "title": "昏",
+          "hanzi": [
+            "昏"
+          ],
+          "pinyin": [
+            "hūn"
+          ],
+          "video": {
+            "file": "识字视频/082-090.mp4",
+            "start": 650,
+            "end": 715
+          }
+        },
+        {
+          "id": "L091",
+          "episode": 91,
+          "title": "昔",
+          "hanzi": [
+            "昔"
+          ],
+          "pinyin": [
+            "xī"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 0,
+            "end": 67
+          }
+        },
+        {
+          "id": "L092",
+          "episode": 92,
+          "title": "星",
+          "hanzi": [
+            "星"
+          ],
+          "pinyin": [
+            "xīng"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 80,
+            "end": 151
+          }
+        },
+        {
+          "id": "L093",
+          "episode": 93,
+          "title": "月",
+          "hanzi": [
+            "月"
+          ],
+          "pinyin": [
+            "yuè"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 165,
+            "end": 241
+          }
+        },
+        {
+          "id": "L094",
+          "episode": 94,
+          "title": "木",
+          "hanzi": [
+            "木"
+          ],
+          "pinyin": [
+            "mù"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 249,
+            "end": 318
+          }
+        },
+        {
+          "id": "L095",
+          "episode": 95,
+          "title": "未",
+          "hanzi": [
+            "未"
+          ],
+          "pinyin": [
+            "wèi"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 328,
+            "end": 383
+          }
+        },
+        {
+          "id": "L096",
+          "episode": 96,
+          "title": "末",
+          "hanzi": [
+            "末"
+          ],
+          "pinyin": [
+            "mò"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 398,
+            "end": 458
+          }
+        },
+        {
+          "id": "L097",
+          "episode": 97,
+          "title": "本",
+          "hanzi": [
+            "本"
+          ],
+          "pinyin": [
+            "běn"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 476,
+            "end": 543
+          }
+        },
+        {
+          "id": "L098",
+          "episode": 98,
+          "title": "束",
+          "hanzi": [
+            "束"
+          ],
+          "pinyin": [
+            "shù"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 553,
+            "end": 609
+          }
+        },
+        {
+          "id": "L099",
+          "episode": 99,
+          "title": "林",
+          "hanzi": [
+            "林"
+          ],
+          "pinyin": [
+            "lín"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 622,
+            "end": 687
+          }
+        },
+        {
+          "id": "L100",
+          "episode": 100,
+          "title": "果",
+          "hanzi": [
+            "果"
+          ],
+          "pinyin": [
+            "guǒ"
+          ],
+          "video": {
+            "file": "识字视频/091-100.mp4",
+            "start": 700,
+            "end": 767
+          }
+        },
+        {
+          "id": "L101",
+          "episode": 101,
+          "title": "欠",
+          "hanzi": [
+            "欠"
+          ],
+          "pinyin": [
+            "qiàn"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 0,
+            "end": 70
+          }
+        },
+        {
+          "id": "L102",
+          "episode": 102,
+          "title": "止",
+          "hanzi": [
+            "止"
+          ],
+          "pinyin": [
+            "zhǐ"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 82,
+            "end": 154
+          }
+        },
+        {
+          "id": "L103",
+          "episode": 103,
+          "title": "步",
+          "hanzi": [
+            "步"
+          ],
+          "pinyin": [
+            "bù"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 163,
+            "end": 231
+          }
+        },
+        {
+          "id": "L104",
+          "episode": 104,
+          "title": "武",
+          "hanzi": [
+            "武"
+          ],
+          "pinyin": [
+            "wǔ"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 242,
+            "end": 308
+          }
+        },
+        {
+          "id": "L105",
+          "episode": 105,
+          "title": "歹",
+          "hanzi": [
+            "歹"
+          ],
+          "pinyin": [
+            "dǎi"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 322,
+            "end": 398
+          }
+        },
+        {
+          "id": "L106",
+          "episode": 106,
+          "title": "母",
+          "hanzi": [
+            "母"
+          ],
+          "pinyin": [
+            "mǔ"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 407,
+            "end": 476
+          }
+        },
+        {
+          "id": "L107",
+          "episode": 107,
+          "title": "比",
+          "hanzi": [
+            "比"
+          ],
+          "pinyin": [
+            "bǐ"
+          ],
+          "video": {
+            "file": "识字视频/101-107.mp4",
+            "start": 485,
+            "end": 547
+          }
+        },
+        {
+          "id": "L108",
+          "episode": 108,
+          "title": "气",
+          "hanzi": [
+            "气"
+          ],
+          "pinyin": [
+            "qì"
+          ],
+          "video": {
+            "file": "识字视频/108.mp4",
+            "start": 0,
+            "end": 79
+          }
+        },
+        {
+          "id": "L109",
+          "episode": 109,
+          "title": "水",
+          "hanzi": [
+            "水"
+          ],
+          "pinyin": [
+            "shuǐ"
+          ],
+          "video": {
+            "file": "识字视频/109-111.mp4",
+            "start": 0,
+            "end": 72
+          }
+        },
+        {
+          "id": "L110",
+          "episode": 110,
+          "title": "泉",
+          "hanzi": [
+            "泉"
+          ],
+          "pinyin": [
+            "quán"
+          ],
+          "video": {
+            "file": "识字视频/109-111.mp4",
+            "start": 79,
+            "end": 151
+          }
+        },
+        {
+          "id": "L111",
+          "episode": 111,
+          "title": "灾",
+          "hanzi": [
+            "灾"
+          ],
+          "pinyin": [
+            "zāi"
+          ],
+          "video": {
+            "file": "识字视频/109-111.mp4",
+            "start": 161,
+            "end": 239
+          }
+        },
+        {
+          "id": "L112",
+          "episode": 112,
+          "title": "熊",
+          "hanzi": [
+            "熊"
+          ],
+          "pinyin": [
+            "xióng"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 0,
+            "end": 67
+          }
+        },
+        {
+          "id": "L113",
+          "episode": 113,
+          "title": "燕",
+          "hanzi": [
+            "燕"
+          ],
+          "pinyin": [
+            "yàn"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 80,
+            "end": 148
+          }
+        },
+        {
+          "id": "L114",
+          "episode": 114,
+          "title": "爪",
+          "hanzi": [
+            "爪"
+          ],
+          "pinyin": [
+            "zhǎo"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 163,
+            "end": 233
+          }
+        },
+        {
+          "id": "L115",
+          "episode": 115,
+          "title": "父",
+          "hanzi": [
+            "父"
+          ],
+          "pinyin": [
+            "fù"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 242,
+            "end": 311
+          }
+        },
+        {
+          "id": "L116",
+          "episode": 116,
+          "title": "片",
+          "hanzi": [
+            "片"
+          ],
+          "pinyin": [
+            "piàn"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 323,
+            "end": 383
+          }
+        },
+        {
+          "id": "L117",
+          "episode": 117,
+          "title": "牙",
+          "hanzi": [
+            "牙"
+          ],
+          "pinyin": [
+            "yá"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 392,
+            "end": 466
+          }
+        },
+        {
+          "id": "L118",
+          "episode": 118,
+          "title": "犬",
+          "hanzi": [
+            "犬"
+          ],
+          "pinyin": [
+            "quǎn"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 476,
+            "end": 540
+          }
+        },
+        {
+          "id": "L119",
+          "episode": 119,
+          "title": "玉",
+          "hanzi": [
+            "玉"
+          ],
+          "pinyin": [
+            "yù"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 551,
+            "end": 625
+          }
+        },
+        {
+          "id": "L120",
+          "episode": 120,
+          "title": "王",
+          "hanzi": [
+            "王"
+          ],
+          "pinyin": [
+            "wáng"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 634,
+            "end": 694
+          }
+        },
+        {
+          "id": "L121",
+          "episode": 121,
+          "title": "瓜",
+          "hanzi": [
+            "瓜"
+          ],
+          "pinyin": [
+            "guā"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 703,
+            "end": 771
+          }
+        },
+        {
+          "id": "L122",
+          "episode": 122,
+          "title": "生",
+          "hanzi": [
+            "生"
+          ],
+          "pinyin": [
+            "shēng"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 780,
+            "end": 843
+          }
+        },
+        {
+          "id": "L123",
+          "episode": 123,
+          "title": "用",
+          "hanzi": [
+            "用"
+          ],
+          "pinyin": [
+            "yòng"
+          ],
+          "video": {
+            "file": "识字视频/112-123.mp4",
+            "start": 853,
+            "end": 917
+          }
+        },
+        {
+          "id": "L124",
+          "episode": 124,
+          "title": "田",
+          "hanzi": [
+            "田"
+          ],
+          "pinyin": [
+            "tián"
+          ],
+          "video": {
+            "file": "识字视频/123-125.mp4",
+            "start": 72,
+            "end": 143
+          }
+        },
+        {
+          "id": "L125",
+          "episode": 125,
+          "title": "电",
+          "hanzi": [
+            "电"
+          ],
+          "pinyin": [
+            "diàn"
+          ],
+          "video": {
+            "file": "识字视频/123-125.mp4",
+            "start": 153,
+            "end": 228
+          }
+        },
+        {
+          "id": "L126",
+          "episode": 126,
+          "title": "男",
+          "hanzi": [
+            "男"
+          ],
+          "pinyin": [
+            "nán"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 83,
+            "end": 147
+          }
+        },
+        {
+          "id": "L127",
+          "episode": 127,
+          "title": "疒",
+          "hanzi": [
+            "疒"
+          ],
+          "pinyin": [
+            "nè"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 153,
+            "end": 222
+          }
+        },
+        {
+          "id": "L128",
+          "episode": 128,
+          "title": "皿",
+          "hanzi": [
+            "皿"
+          ],
+          "pinyin": [
+            "mǐn"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 230,
+            "end": 302
+          }
+        },
+        {
+          "id": "L129",
+          "episode": 129,
+          "title": "目",
+          "hanzi": [
+            "目"
+          ],
+          "pinyin": [
+            "mù"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 310,
+            "end": 386
+          }
+        },
+        {
+          "id": "L130",
+          "episode": 130,
+          "title": "矢",
+          "hanzi": [
+            "矢"
+          ],
+          "pinyin": [
+            "shǐ"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 395,
+            "end": 460
+          }
+        },
+        {
+          "id": "L131",
+          "episode": 131,
+          "title": "石",
+          "hanzi": [
+            "石"
+          ],
+          "pinyin": [
+            "shí"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 466,
+            "end": 537
+          }
+        },
+        {
+          "id": "L132",
+          "episode": 132,
+          "title": "示",
+          "hanzi": [
+            "示"
+          ],
+          "pinyin": [
+            "shì"
+          ],
+          "video": {
+            "file": "识字视频/125-132.mp4",
+            "start": 543,
+            "end": 614
+          }
+        },
+        {
+          "id": "L133",
+          "episode": 133,
+          "title": "禾",
+          "hanzi": [
+            "禾"
+          ],
+          "pinyin": [
+            "hé"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 0,
+            "end": 75
+          }
+        },
+        {
+          "id": "L134",
+          "episode": 134,
+          "title": "穴",
+          "hanzi": [
+            "穴"
+          ],
+          "pinyin": [
+            "xué"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 84,
+            "end": 157
+          }
+        },
+        {
+          "id": "L135",
+          "episode": 135,
+          "title": "立",
+          "hanzi": [
+            "立"
+          ],
+          "pinyin": [
+            "lì"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 166,
+            "end": 231
+          }
+        },
+        {
+          "id": "L136",
+          "episode": 136,
+          "title": "竹",
+          "hanzi": [
+            "竹"
+          ],
+          "pinyin": [
+            "zhú"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 240,
+            "end": 314
+          }
+        },
+        {
+          "id": "L137",
+          "episode": 137,
+          "title": "米",
+          "hanzi": [
+            "米"
+          ],
+          "pinyin": [
+            "mǐ"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 324,
+            "end": 400
+          }
+        },
+        {
+          "id": "L138",
+          "episode": 138,
+          "title": "网",
+          "hanzi": [
+            "网"
+          ],
+          "pinyin": [
+            "wǎng"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 410,
+            "end": 484
+          }
+        },
+        {
+          "id": "L139",
+          "episode": 139,
+          "title": "羊",
+          "hanzi": [
+            "羊"
+          ],
+          "pinyin": [
+            "yáng"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 493,
+            "end": 566
+          }
+        },
+        {
+          "id": "L140",
+          "episode": 140,
+          "title": "老",
+          "hanzi": [
+            "老"
+          ],
+          "pinyin": [
+            "lǎo"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 574,
+            "end": 635
+          }
+        },
+        {
+          "id": "L141",
+          "episode": 141,
+          "title": "耳",
+          "hanzi": [
+            "耳"
+          ],
+          "pinyin": [
+            "ěr"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 644,
+            "end": 719
+          }
+        },
+        {
+          "id": "L142",
+          "episode": 142,
+          "title": "肉",
+          "hanzi": [
+            "肉"
+          ],
+          "pinyin": [
+            "ròu"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 728,
+            "end": 805
+          }
+        },
+        {
+          "id": "L143",
+          "episode": 143,
+          "title": "自",
+          "hanzi": [
+            "自"
+          ],
+          "pinyin": [
+            "zì"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 814,
+            "end": 887
+          }
+        },
+        {
+          "id": "L144",
+          "episode": 144,
+          "title": "舌",
+          "hanzi": [
+            "舌"
+          ],
+          "pinyin": [
+            "shé"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 893,
+            "end": 967
+          }
+        },
+        {
+          "id": "L145",
+          "episode": 145,
+          "title": "舍",
+          "hanzi": [
+            "舍"
+          ],
+          "pinyin": [
+            "shè"
+          ],
+          "video": {
+            "file": "识字视频/133-145.mp4",
+            "start": 975,
+            "end": 1040
+          }
+        },
+        {
+          "id": "L146",
+          "episode": 146,
+          "title": "舟",
+          "hanzi": [
+            "舟"
+          ],
+          "pinyin": [
+            "zhōu"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 0,
+            "end": 70
+          }
+        },
+        {
+          "id": "L147",
+          "episode": 147,
+          "title": "艹",
+          "hanzi": [
+            "艹"
+          ],
+          "pinyin": [
+            "cǎo"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 78,
+            "end": 140
+          }
+        },
+        {
+          "id": "L148",
+          "episode": 148,
+          "title": "虎",
+          "hanzi": [
+            "虎"
+          ],
+          "pinyin": [
+            "hǔ"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 151,
+            "end": 233
+          }
+        },
+        {
+          "id": "L149",
+          "episode": 149,
+          "title": "虫",
+          "hanzi": [
+            "虫"
+          ],
+          "pinyin": [
+            "chóng"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 240,
+            "end": 308
+          }
+        },
+        {
+          "id": "L150",
+          "episode": 150,
+          "title": "血",
+          "hanzi": [
+            "血"
+          ],
+          "pinyin": [
+            "xuè"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 318,
+            "end": 384
+          }
+        },
+        {
+          "id": "L151",
+          "episode": 151,
+          "title": "衣",
+          "hanzi": [
+            "衣"
+          ],
+          "pinyin": [
+            "yī"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 397,
+            "end": 471
+          }
+        },
+        {
+          "id": "L152",
+          "episode": 152,
+          "title": "西",
+          "hanzi": [
+            "西"
+          ],
+          "pinyin": [
+            "xī"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 481,
+            "end": 549
+          }
+        },
+        {
+          "id": "L153",
+          "episode": 153,
+          "title": "谷",
+          "hanzi": [
+            "谷"
+          ],
+          "pinyin": [
+            "gǔ"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 557,
+            "end": 608
+          }
+        },
+        {
+          "id": "L154",
+          "episode": 154,
+          "title": "豕",
+          "hanzi": [
+            "豕"
+          ],
+          "pinyin": [
+            "shǐ"
+          ],
+          "video": {
+            "file": "识字视频/146-154.mp4",
+            "start": 616,
+            "end": 686
+          }
+        },
+        {
+          "id": "L155",
+          "episode": 155,
+          "title": "象",
+          "hanzi": [
+            "象"
+          ],
+          "pinyin": [
+            "xiàng"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 0,
+            "end": 71
+          }
+        },
+        {
+          "id": "L156",
+          "episode": 156,
+          "title": "贝",
+          "hanzi": [
+            "贝"
+          ],
+          "pinyin": [
+            "bèi"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 80,
+            "end": 149
+          }
+        },
+        {
+          "id": "L157",
+          "episode": 157,
+          "title": "走",
+          "hanzi": [
+            "走"
+          ],
+          "pinyin": [
+            "zǒu"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 177,
+            "end": 247
+          }
+        },
+        {
+          "id": "L158",
+          "episode": 158,
+          "title": "足",
+          "hanzi": [
+            "足"
+          ],
+          "pinyin": [
+            "zú"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 261,
+            "end": 336
+          }
+        },
+        {
+          "id": "L159",
+          "episode": 159,
+          "title": "车",
+          "hanzi": [
+            "车"
+          ],
+          "pinyin": [
+            "chē"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 345,
+            "end": 419
+          }
+        },
+        {
+          "id": "L160",
+          "episode": 160,
+          "title": "邑",
+          "hanzi": [
+            "邑"
+          ],
+          "pinyin": [
+            "yì"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 427,
+            "end": 507
+          }
+        },
+        {
+          "id": "L161",
+          "episode": 161,
+          "title": "酉",
+          "hanzi": [
+            "酉"
+          ],
+          "pinyin": [
+            "yǒu"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 515,
+            "end": 590
+          }
+        },
+        {
+          "id": "L162",
+          "episode": 162,
+          "title": "金",
+          "hanzi": [
+            "金"
+          ],
+          "pinyin": [
+            "jīn"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 600,
+            "end": 683
+          }
+        },
+        {
+          "id": "L163",
+          "episode": 163,
+          "title": "门",
+          "hanzi": [
+            "门"
+          ],
+          "pinyin": [
+            "mén"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 690,
+            "end": 769
+          }
+        },
+        {
+          "id": "L164",
+          "episode": 164,
+          "title": "阜",
+          "hanzi": [
+            "阜"
+          ],
+          "pinyin": [
+            "fù"
+          ],
+          "video": {
+            "file": "识字视频/155-164.mp4",
+            "start": 778,
+            "end": 849
+          }
+        },
+        {
+          "id": "L165",
+          "episode": 165,
+          "title": "隹",
+          "hanzi": [
+            "隹"
+          ],
+          "pinyin": [
+            "zhuī"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 0,
+            "end": 76
+          }
+        },
+        {
+          "id": "L166",
+          "episode": 166,
+          "title": "雨",
+          "hanzi": [
+            "雨"
+          ],
+          "pinyin": [
+            "yǔ"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 87,
+            "end": 165
+          }
+        },
+        {
+          "id": "L167",
+          "episode": 167,
+          "title": "雪",
+          "hanzi": [
+            "雪"
+          ],
+          "pinyin": [
+            "xuě"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 175,
+            "end": 244
+          }
+        },
+        {
+          "id": "L168",
+          "episode": 168,
+          "title": "页",
+          "hanzi": [
+            "页"
+          ],
+          "pinyin": [
+            "yè"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 255,
+            "end": 330
+          }
+        },
+        {
+          "id": "L169",
+          "episode": 169,
+          "title": "风",
+          "hanzi": [
+            "风"
+          ],
+          "pinyin": [
+            "fēng"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 340,
+            "end": 409
+          }
+        },
+        {
+          "id": "L170",
+          "episode": 170,
+          "title": "食",
+          "hanzi": [
+            "食"
+          ],
+          "pinyin": [
+            "shí"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 420,
+            "end": 500
+          }
+        },
+        {
+          "id": "L171",
+          "episode": 171,
+          "title": "首",
+          "hanzi": [
+            "首"
+          ],
+          "pinyin": [
+            "shǒu"
+          ],
+          "video": {
+            "file": "识字视频/165-171.mp4",
+            "start": 512,
+            "end": 586
+          }
+        },
+        {
+          "id": "L172",
+          "episode": 172,
+          "title": "马",
+          "hanzi": [
+            "马"
+          ],
+          "pinyin": [
+            "mǎ"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 0,
+            "end": 76
+          }
+        },
+        {
+          "id": "L173",
+          "episode": 173,
+          "title": "骨",
+          "hanzi": [
+            "骨"
+          ],
+          "pinyin": [
+            "gǔ"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 89,
+            "end": 167
+          }
+        },
+        {
+          "id": "L174",
+          "episode": 174,
+          "title": "鬼",
+          "hanzi": [
+            "鬼"
+          ],
+          "pinyin": [
+            "guǐ"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 174,
+            "end": 244
+          }
+        },
+        {
+          "id": "L175",
+          "episode": 175,
+          "title": "鱼",
+          "hanzi": [
+            "鱼"
+          ],
+          "pinyin": [
+            "yú"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 252,
+            "end": 323
+          }
+        },
+        {
+          "id": "L176",
+          "episode": 176,
+          "title": "鸟",
+          "hanzi": [
+            "鸟"
+          ],
+          "pinyin": [
+            "niǎo"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 330,
+            "end": 406
+          }
+        },
+        {
+          "id": "L177",
+          "episode": 177,
+          "title": "鹿",
+          "hanzi": [
+            "鹿"
+          ],
+          "pinyin": [
+            "lù"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 414,
+            "end": 471
+          }
+        },
+        {
+          "id": "L178",
+          "episode": 178,
+          "title": "鼠",
+          "hanzi": [
+            "鼠"
+          ],
+          "pinyin": [
+            "shǔ"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 480,
+            "end": 546
+          }
+        },
+        {
+          "id": "L179",
+          "episode": 179,
+          "title": "龙",
+          "hanzi": [
+            "龙"
+          ],
+          "pinyin": [
+            "lóng"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 554,
+            "end": 641
+          }
+        },
+        {
+          "id": "L180",
+          "episode": 180,
+          "title": "龟",
+          "hanzi": [
+            "龟"
+          ],
+          "pinyin": [
+            "guī"
+          ],
+          "video": {
+            "file": "识字视频/172-180 .mp4",
+            "start": 648,
+            "end": 690
+          }
+        }
+      ]
+    }
+  ]
+}
