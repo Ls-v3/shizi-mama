@@ -41,8 +41,6 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
 
-        rootDir = new File(Environment.getExternalStorageDirectory(), "识字乐园");
-
         webView = new WebView(this);
         WebSettings settings = webView.getSettings();
         settings.setJavaScriptEnabled(true);
@@ -116,8 +114,9 @@ public class MainActivity extends Activity {
 
     private void loadApp() {
         if (loaded) return;
-        File indexFile = new File(rootDir, "index.html");
-        if (!indexFile.isFile()) {
+        if (rootDir == null) rootDir = findContentRoot();
+        File indexFile = rootDir == null ? null : new File(rootDir, "index.html");
+        if (indexFile == null || !indexFile.isFile()) {
             showMissingFolderPage();
             return;
         }
@@ -142,9 +141,56 @@ public class MainActivity extends Activity {
     }
 
     private void showMissingFolderPage() {
+        File external = Environment.getExternalStorageDirectory();
         showTextPage("未找到识字乐园文件夹",
-                "请把 <code>识字乐园</code> 文件夹（里面应有 <code>index.html</code>）移动到<strong>内部存储根目录</strong>，"
-                        + "使其路径为：<br/><code>" + rootDir.getAbsolutePath() + "</code><br/>然后重新打开本应用。");
+                "请在平板文件管理器中，把 <code>识字乐园</code> 文件夹（里面应有 <code>index.html</code>）放到<strong>内部存储</strong>根目录，"
+                        + "或放到内部存储下的文件夹中（最多三层），例如：<br/>"
+                        + "<code>" + external.getAbsolutePath() + "/识字乐园/index.html</code><br/>"
+                        + "或<br/><code>" + external.getAbsolutePath() + "/识字乐园-平板版/识字乐园/index.html</code><br/>"
+                        + "然后重新打开本应用。");
+    }
+
+    private File findContentRoot() {
+        File external = Environment.getExternalStorageDirectory();
+        File[] candidates = new File[]{
+                new File(external, "识字乐园"),
+                new File(external, "识字乐园-平板版/识字乐园"),
+                new File(external, "Download/识字乐园"),
+                new File(external, "Download/识字乐园-平板版/识字乐园")
+        };
+        for (File candidate : candidates) {
+            if (isContentDir(candidate)) return candidate;
+        }
+        return searchContentRoot(external, 0, new int[]{0});
+    }
+
+    private File searchContentRoot(File dir, int depth, int[] visited) {
+        if (depth > 3 || visited[0] > 600) return null;
+        File[] children;
+        try {
+            children = dir.listFiles();
+        } catch (Exception ignored) {
+            return null;
+        }
+        if (children == null) return null;
+        for (File child : children) {
+            if (child.isDirectory() && isContentDir(child)) return child;
+        }
+        for (File child : children) {
+            if (!child.isDirectory() || !child.canRead()) continue;
+            String name = child.getName();
+            if (name.equals("Android") || name.startsWith(".")) continue;
+            visited[0]++;
+            File found = searchContentRoot(child, depth + 1, visited);
+            if (found != null) return found;
+        }
+        return null;
+    }
+
+    private boolean isContentDir(File dir) {
+        return dir != null && dir.isDirectory()
+                && new File(dir, "index.html").isFile()
+                && new File(dir, "data/course.json").isFile();
     }
 
     private void showTextPage(String title, String body) {

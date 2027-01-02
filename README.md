@@ -43,7 +43,7 @@ npm start
 
 浏览器不允许把本地文件页面“添加到桌面”。如果希望平板上有一个独立的「识字乐园」桌面图标，可以使用 `android/` 里的 WebView 外壳：
 
-1. 平板内部存储根目录准备好 `识字乐园/` 文件夹（`/storage/emulated/0/识字乐园/index.html`）。
+1. 平板内部存储中准备好 `识字乐园/` 文件夹（如 `内部存储/识字乐园/index.html`，或 `内部存储/识字乐园-平板版/识字乐园/index.html`；App 会自动查找内部存储中最多三层的 `识字乐园` 文件夹）。
 2. 仓库推送到 GitHub 后，`.github/workflows/build-shell-apk.yml` 会在 Actions 中自动构建 `app-debug.apk`；在 GitHub 仓库的 **Actions → Build shell APK** → 最新运行页底部 **Artifacts** 下载 `shizi-leyuan-shell-apk`，解压后把 `app-debug.apk` 拷到平板安装（允许安装未知来源应用）。
 3. 首次打开按提示授予「所有文件访问权限」（Android 11+）或存储权限。读页整句朗读通过系统 TTS 桥接，视频直接从平板上的 `识字乐园` 文件夹读取。
 
