@@ -72,6 +72,11 @@
     }
   };
 
-  window.SpeechSynthesisUtterance = Utterance;
-  window.speechSynthesis = synth;
+  try {
+    Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: Utterance, configurable: true, writable: true });
+    Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true, writable: true });
+  } catch (err) {
+    window.SpeechSynthesisUtterance = Utterance;
+    window.speechSynthesis = synth;
+  }
 })();
