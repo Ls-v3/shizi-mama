@@ -39,6 +39,16 @@ npm start
 
 适用范围：任意安卓平板；应用不绑定特定品牌。学习进度保存在所用浏览器的本地存储中。
 
+## Android 桌面图标（壳 APK）
+
+浏览器不允许把本地文件页面“添加到桌面”。如果希望平板上有一个独立的「识字乐园」桌面图标，可以使用 `android/` 里的 WebView 外壳：
+
+1. 平板内部存储根目录准备好 `识字乐园/` 文件夹（`/storage/emulated/0/识字乐园/index.html`）。
+2. 仓库推送到 GitHub 后，`.github/workflows/build-shell-apk.yml` 会在 Actions 中自动构建 `app-debug.apk`；在 GitHub 仓库的 **Actions → Build shell APK** → 最新运行页底部 **Artifacts** 下载 `shizi-leyuan-shell-apk`，解压后把 `app-debug.apk` 拷到平板安装（允许安装未知来源应用）。
+3. 首次打开按提示授予「所有文件访问权限」（Android 11+）或存储权限。读页整句朗读通过系统 TTS 桥接，视频直接从平板上的 `识字乐园` 文件夹读取。
+
+详见 [android/README.md](android/README.md)。
+
 ## 关于教学视频
 
 **完整使用（在「学」页播放各集教学视频）的前提条件**：先从下面的百度网盘链接下载 `拼音视频/` 与 `识字视频/`，解压到项目根目录（或平板 `识字乐园/` 根目录），并保持目录名不变、不要改动文件名。
@@ -74,6 +84,8 @@ sw.js                         PWA 离线缓存
 manifest.webmanifest          PWA 清单
 docs/SPEC.md                  完整功能规格与实现说明
 docs/screenshots/             README 界面截图
+android/                      Android 桌面壳源码（WebView + 本地文件服务，由 GitHub Actions 构建 APK）
+.github/workflows/            GitHub Actions 云端打包壳 APK
 ```
 
 ## 脚本

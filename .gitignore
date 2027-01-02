@@ -14,3 +14,9 @@ data/course.backup.json
 *.zip
 平板版/
 识字乐园-平板版/
+
+# Android 构建产物（壳 APK 由 GitHub Actions 构建）
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
