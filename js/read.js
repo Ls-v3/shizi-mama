@@ -128,12 +128,13 @@
     return null;
   }
 
-  function isFileProtocol() {
-    return Boolean(global.location && global.location.protocol === 'file:');
+  function isLocalProtocol() {
+    const protocol = global.location && global.location.protocol;
+    return Boolean(protocol) && !/^https?:$/.test(protocol);
   }
 
   function fetchJson(url) {
-    if (isFileProtocol()) {
+    if (isLocalProtocol()) {
       const offline = offlineJson(url);
       if (offline) return Promise.resolve(offline);
     }

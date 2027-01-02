@@ -15,9 +15,10 @@
   function loadData(char) {
     if (dataCache.has(char)) return dataCache.get(char);
     const offline = global.__ZISHU_DATA__ && global.__ZISHU_DATA__.hanzi;
-    const isFile = Boolean(global.location && global.location.protocol === 'file:');
+    const protocol = global.location && global.location.protocol;
+    const isLocal = Boolean(protocol) && !/^https?:$/.test(protocol);
     const hasOffline = Boolean(offline && Object.prototype.hasOwnProperty.call(offline, char));
-    const promise = isFile && hasOffline
+    const promise = isLocal && hasOffline
       ? Promise.resolve(offline[char])
       : new Promise(function (resolve, reject) {
           const local = 'data/hanzi/' + encodeURIComponent(char) + '.json';

@@ -35,7 +35,7 @@ npm start
 1. 运行 `npm run build:offline`。
 2. 准备视频（前提条件）：按[关于教学视频](#关于教学视频)从百度网盘下载 `拼音视频/`、`识字视频/`，解压到项目根目录。
 3. 将 `index.html`、`css/`、`js/`、`vendor/`、`data/`、`icons/`、`audio/`、`manifest.webmanifest`、`拼音视频/`、`识字视频/` 复制到平板的 `内部存储/识字乐园/`（可先打包成 zip 拷到平板后解压）。
-4. 在安卓平板上用 Chrome / Edge 等浏览器打开 `file:///sdcard/识字乐园/index.html`（部分设备为 `file:///storage/emulated/0/识字乐园/index.html`），并添加到主屏幕或桌面。
+4. 在安卓平板上用 Chrome / Edge 等浏览器打开 `file:///sdcard/识字乐园/index.html`（部分设备为 `file:///storage/emulated/0/识字乐园/index.html`）；也可以在文件管理器中直接点击 `index.html` 并选择 Edge 打开（`content://` 方式已兼容）。打开后添加到主屏幕或桌面。
 
 适用范围：任意安卓平板；应用不绑定特定品牌。学习进度保存在所用浏览器的本地存储中。
 

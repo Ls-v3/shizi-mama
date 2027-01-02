@@ -940,12 +940,12 @@
     if (!/^[\u3400-\u9fff]$/.test(ch)) return;
     const py = String(pinyin || '').trim();
     const offline = window.__ZISHU_DATA__ && window.__ZISHU_DATA__.hanzi;
-    const isFile = location.protocol === 'file:';
+    const isLocal = !/^https?:$/.test(location.protocol);
     const hasOffline = Boolean(offline && Object.prototype.hasOwnProperty.call(offline, ch));
     const missing = function () {
       showToast('「' + ch + '」暂无笔顺数据，暂时不能描红和默写', 'warn');
     };
-    if (isFile) {
+    if (isLocal) {
       if (hasOffline) openCustomLesson(ch, py);
       else missing();
       return;
@@ -1241,7 +1241,7 @@
   }
 
   function registerServiceWorker() {
-    if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+    if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
     const register = function () {
       navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(function (err) {
         console.warn('Service Worker 注册失败', err);
@@ -1341,7 +1341,7 @@
     if (!main) return;
     main.innerHTML = '<div class="fatal"><strong>应用加载失败</strong><br />' +
       escapeHtml(err && err.message ? err.message : '未知错误') +
-      '<br /><br />请确认已通过本地服务器打开（npm start），并检查 data/course.json 是否存在。</div>';
+      '<br /><br />请确认 data/offline-data.js 与 data/course.json 是否存在且完整；若直接打开 index.html 失败，请先运行 npm run build:offline，或改用 npm start 通过本地服务器打开。</div>';
   }
 
   async function init() {

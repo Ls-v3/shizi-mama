@@ -75,14 +75,15 @@
     return data && typeof data === 'object' ? data : null;
   }
 
-  function isFileProtocol() {
-    return Boolean(global.location && global.location.protocol === 'file:');
+  function isLocalProtocol() {
+    const protocol = global.location && global.location.protocol;
+    return Boolean(protocol) && !/^https?:$/.test(protocol);
   }
 
   async function loadCourse(force) {
     if (courseData && !force) return courseData;
     const offline = offlineData();
-    const rawPromise = isFileProtocol() && offline && offline.course
+    const rawPromise = isLocalProtocol() && offline && offline.course
       ? Promise.resolve(offline.course)
       : fetch('data/course.json', { cache: force ? 'no-store' : 'default' })
         .then(function (res) {
